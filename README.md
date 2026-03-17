@@ -20,3 +20,6 @@ Git, GitHub, repository, clode, commit, push, pull, remote repository, local rep
 * Git Bash
 * GitHub account
 * интернет холболт
+
+## 5. Branch дээр хийсэн өөрчлөлт
+Энэ хэсгийг feature-readme branch дээр нэмсэн
