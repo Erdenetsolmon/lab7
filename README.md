@@ -23,3 +23,8 @@ Git, GitHub, repository, clode, commit, push, pull, remote repository, local rep
 
 ## 5. Branch дээр хийсэн өөрчлөлт
 Энэ хэсгийг feature-readme branch дээр нэмсэн
+
+## Миний мэдээлэл
+Нэр: Эрдэнэцолмон
+Анги: Программ хангамж II
+Мэргэжил: Программ хангамжийн инженер
